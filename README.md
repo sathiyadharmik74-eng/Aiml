@@ -135,7 +135,7 @@ python app.py
 ## 👤 Author
 
 **dharmik sathiya**
-GitHub: [@dhruvitakola555](https://github.com/dhruvitakola555)
+GitHub: [sathiyadharmik74-eng](https://github.com/sathiyadharmik74-eng/Aiml.git)
 
 ---
 
