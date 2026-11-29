@@ -134,7 +134,7 @@ python app.py
 
 ## 👤 Author
 
-**Dhruvit akola**
+**dharmik sathiya**
 GitHub: [@dhruvitakola555](https://github.com/dhruvitakola555)
 
 ---
